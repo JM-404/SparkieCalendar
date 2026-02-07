@@ -1,0 +1,16 @@
+api:
+  # Preferred: set OPENAI_API_KEY in environment instead of putting key in file.
+  api_key: ""
+  base_url: "https://api.openai.com/v1"
+  model: "gpt-4o"
+
+calendar:
+  default_calendar: "Calendar"
+
+obsidian:
+  log_dir: "/Users/yourname/Documents/Obsidian Vault/Log"
+
+workday:
+  start: "10:00"
+  end: "23:30"
+  default_task_minutes: 90

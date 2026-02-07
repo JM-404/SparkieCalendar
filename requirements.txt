@@ -1,0 +1,9 @@
+openai>=1.0.0
+typer
+pydantic
+python-dateutil
+rich
+aw-client
+fastapi
+uvicorn
+PyYAML

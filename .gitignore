@@ -1,0 +1,32 @@
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Node
+node_modules/
+dashboard/node_modules/
+
+# Rust / Tauri
+floating/target/
+
+# Local runtime data
+data/logs/
+data/*.json
+data/*.jsonl
+
+# Local secrets / env
+.env
+.env.*
+!.env.example
+config.local.yaml
+
+# Build outputs
+dashboard/dist/

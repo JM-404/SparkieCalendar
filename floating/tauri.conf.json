@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "SparkieCalendar",
+  "version": "0.1.0",
+  "identifier": "com.jm.sparkiecalendar",
+  "build": {
+    "beforeBuildCommand": "cd dashboard && npm run build",
+    "beforeDevCommand": "cd dashboard && npm run dev",
+    "devUrl": "http://localhost:1107",
+    "frontendDist": "../dashboard/dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "SparkieCalendar",
+        "width": 1200,
+        "height": 800,
+        "resizable": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {}
+}
